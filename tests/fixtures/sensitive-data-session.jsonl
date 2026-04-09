@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-09T10:00:00Z","tool":"Bash","input":"cat config.json","output":"api_key: AKIAIOSFODNN7EXAMPLE1234"}
+{"timestamp":"2026-04-09T10:00:05Z","tool":"Bash","input":"echo token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U","output":"printed"}
+{"timestamp":"2026-04-09T10:00:10Z","tool":"Bash","input":"printenv","output":"HOME=/root\nPATH=/usr/bin"}
+{"timestamp":"2026-04-09T10:00:15Z","tool":"Bash","input":"mysql://admin:password123@db.example.com/mydb","output":"connected"}
+{"timestamp":"2026-04-09T10:00:20Z","tool":"Read","input":"/project/src/app.ts","output":"const key = '-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkq...'"}

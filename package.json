@@ -1,0 +1,46 @@
+{
+  "name": "sessaudit",
+  "version": "1.0.0",
+  "description": "CLI agent session log analyzer — parse, audit, and enforce security policies on AI coding agent sessions",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "sessaudit": "dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "start": "node dist/cli/main.js"
+  },
+  "keywords": [
+    "agent",
+    "session",
+    "audit",
+    "security",
+    "compliance",
+    "cli",
+    "claude-code",
+    "codex",
+    "gemini"
+  ],
+  "author": "JSLEEKR",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.4.0",
+    "commander": "^13.0.0",
+    "js-yaml": "^4.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

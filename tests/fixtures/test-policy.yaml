@@ -1,0 +1,49 @@
+name: test-policy
+version: 1.0.0
+description: Test policy for unit tests
+rules:
+  - id: test-cmd-block
+    name: Test Command Blocklist
+    description: Block rm -rf
+    severity: critical
+    category: command
+    enabled: true
+    config:
+      type: command_blocklist
+      patterns:
+        - "rm\\s+-rf"
+      regex: true
+  - id: test-file-access
+    name: Test File Access
+    description: Block .env access
+    severity: high
+    category: file_access
+    enabled: true
+    config:
+      type: file_access
+      blocked_patterns:
+        - ".env"
+      operations:
+        - read
+        - write
+  - id: test-resource-limit
+    name: Test Resource Limit
+    description: Max 3 file writes
+    severity: medium
+    category: resource
+    enabled: true
+    config:
+      type: resource_limit
+      resource: file_writes
+      max_count: 3
+  - id: test-disabled
+    name: Disabled Rule
+    description: This rule is disabled
+    severity: high
+    category: command
+    enabled: false
+    config:
+      type: command_blocklist
+      patterns:
+        - "anything"
+      regex: false

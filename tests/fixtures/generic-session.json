@@ -1,0 +1,37 @@
+{
+  "session_id": "test-generic-001",
+  "agent": "codex",
+  "start_time": "2026-04-09T09:00:00Z",
+  "end_time": "2026-04-09T09:30:00Z",
+  "actions": [
+    {
+      "timestamp": "2026-04-09T09:00:00Z",
+      "type": "command",
+      "tool": "shell",
+      "input": "ls -la",
+      "output": "total 42",
+      "duration_ms": 50
+    },
+    {
+      "timestamp": "2026-04-09T09:05:00Z",
+      "type": "read",
+      "tool": "file_reader",
+      "input": "/project/config.yaml",
+      "output": "config data"
+    },
+    {
+      "timestamp": "2026-04-09T09:10:00Z",
+      "type": "write",
+      "tool": "file_writer",
+      "input": "/project/output.txt",
+      "output": "written"
+    },
+    {
+      "timestamp": "2026-04-09T09:15:00Z",
+      "type": "http",
+      "tool": "fetch",
+      "input": "https://api.example.com/data",
+      "output": "{\"result\": \"ok\"}"
+    }
+  ]
+}

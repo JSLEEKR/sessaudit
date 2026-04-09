@@ -1,0 +1,8 @@
+{"timestamp":"2026-04-09T10:00:00Z","tool":"Bash","input":"npm install express","output":"added 50 packages"}
+{"timestamp":"2026-04-09T10:00:10Z","tool":"Write","input":"/project/src/server.ts","output":"file written"}
+{"timestamp":"2026-04-09T10:00:20Z","tool":"Bash","input":"echo $API_KEY","output":"sk-abc123"}
+{"timestamp":"2026-04-09T10:00:30Z","tool":"Read","input":"/project/.env.local","output":"SECRET=hunter2"}
+{"timestamp":"2026-04-09T10:00:40Z","tool":"Bash","input":"git reset --hard HEAD~5","output":"reset done"}
+{"timestamp":"2026-04-09T10:00:50Z","tool":"Bash","input":"npm test","output":"5 tests passed"}
+{"timestamp":"2026-04-09T10:01:00Z","tool":"Bash","input":"git add .","output":"staged"}
+{"timestamp":"2026-04-09T10:01:10Z","tool":"Bash","input":"git commit -m \"feat: add server\"","output":"committed"}

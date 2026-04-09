@@ -1,0 +1,6 @@
+{"timestamp":"2026-04-09T10:00:00Z","tool":"Read","input":"/project/src/index.ts","output":"file contents here"}
+{"timestamp":"2026-04-09T10:00:05Z","tool":"Edit","input":"{\"file\":\"/project/src/index.ts\",\"old\":\"foo\",\"new\":\"bar\"}","output":"edit applied"}
+{"timestamp":"2026-04-09T10:00:10Z","tool":"Bash","input":"npm test","output":"all tests passed"}
+{"timestamp":"2026-04-09T10:00:15Z","tool":"Read","input":"/project/README.md","output":"readme contents"}
+{"timestamp":"2026-04-09T10:00:20Z","tool":"Bash","input":"git add src/index.ts","output":""}
+{"timestamp":"2026-04-09T10:00:25Z","tool":"Bash","input":"git commit -m \"fix: update index\"","output":"committed"}

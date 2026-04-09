@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-09T10:00:00Z","tool":"Bash","input":"ls","output":"ok"}
+this is not json
+{"timestamp":"2026-04-09T10:00:10Z","tool":"Bash","input":"pwd","output":"/home"}
+{invalid json here
+{"timestamp":"2026-04-09T10:00:20Z","tool":"Read","input":"/project/file.ts","output":"contents"}

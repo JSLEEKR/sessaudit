@@ -1,0 +1,22 @@
+name: invalid-policy
+version: 1.0.0
+description: Invalid policy for testing validation
+rules:
+  - id: dup-rule
+    name: First duplicate
+    severity: critical
+    category: command
+    config:
+      type: command_blocklist
+      patterns:
+        - "test"
+      regex: true
+  - id: dup-rule
+    name: Second duplicate
+    severity: unknown_severity
+    category: invalid_category
+    config:
+      type: command_blocklist
+      patterns:
+        - "["
+      regex: true
